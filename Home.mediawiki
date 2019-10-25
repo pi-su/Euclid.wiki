@@ -1,17 +1,10 @@
 = Definitions =
 == Object ==
 Refers to an object and can hold member variables and functions.<br/>
-Example:<br/>
-<code>
-$user = new User($id);
-</code>
 
 == Field ==
 Refers to a '''static class''' or '''namespace''' and ''should'' only hold function(s) or nested Fields.<br/>
-Example:<br/>
-<code>
-\Web\Score::Submit();
-</code>
+Namespaces should always hold static classes like <code>\Namespace-Field\Class-Field::function()</code>.<br/>
 
 = Overview =
 {|
