@@ -1,0 +1,33 @@
+== Welcome to the '''π-su''' documentation! ==
+This documentation (should) cover all of π-su internal structure and function calls.
+Euclid is written in PHP.
+
+=== Definitions ===
+
+==== Object ====
+Refers to an object and can hold member variables and functions.<br/>
+Example:<br/>
+<code>
+$user = new User($id);
+</code>
+
+==== Field ====
+Refers to a '''static class''' or '''namespace''' and ''should'' only hold function(s) or nested Fields.<br/>
+Example:<br/>
+<code>
+\Web\Score::Submit();
+</code>
+=== Overview ===
+{|
+! Name !! Type !! Description
+|-
+| [[User|User]] || [[#object|Object]] || -
+|-
+| [[Beatmap|Beatmap]] || [[#object|Object]] || -
+|-
+| [[Score|Score]] || [[#object|Object]] || -
+|-
+| [[Global|Global]] || [[#field|Field]] || -
+|-
+| [[Web|Web]] || [[#field|Field]] || Holds functions for `/web/` client requests
+|}
