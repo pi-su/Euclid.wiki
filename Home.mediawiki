@@ -10,13 +10,13 @@ Namespaces should always hold static classes like <code>\Namespace-Field\Class-F
 {|
 ! Name !! Type !! Description
 |-
-| [[User]] || [[Home#Object|Object]] || -
+| [[User]] || [[Home#Object|Object]] || Represents a user
 |-
-| [[Beatmap]] || [[Home#Object|Object]] || -
+| [[Beatmap]] || [[Home#Object|Object]] || Represents a beatmap
 |-
-| [[Score]] || [[Home#Object|Object]] || -
+| [[Score]] || [[Home#Object|Object]] || Represents a score
 |-
-| [[Global]] || [[Home#Field|Field]] || -
+| [[Global]] || [[Home#Field|Field]] || Holds Globally used functions and variables
 |-
 | [[Web]] || [[Home#Field|Field]] || Holds functions for <code>/web/</code> client requests
 |}
