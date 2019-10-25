@@ -1,1 +1,1 @@
-[[#wiki-wrapper|Back to top]]
+[[./#wiki-wrapper|Back to top]]
