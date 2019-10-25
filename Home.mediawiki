@@ -1,9 +1,4 @@
-== Welcome to the '''π-su''' documentation! ==
-This documentation (should) cover all of π-su internal structure and function calls.
-Euclid is written in PHP.
-
 === Definitions ===
-
 ==== Object ====
 Refers to an object and can hold member variables and functions.<br/>
 Example:<br/>
