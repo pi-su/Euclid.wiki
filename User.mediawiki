@@ -1,0 +1,20 @@
+= Structure =
+== Members ==
+{|
+! Name !! type !! Description
+|-
+| id || int(11) ||unique user id
+|-
+| name || varchar(32) || unique user name
+|-
+| mail || varchar(64) || user email address
+|-
+| discord || varchar(64) || user discord tag
+|-
+| website || varchar(64) || user custom url
+|-
+| permissions || int(11) || user [[permissions]]
+|-
+| time_registered || DATETIME || user registration date + time
+|-
+|}
