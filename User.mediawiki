@@ -3,7 +3,7 @@
 * Overloads:
 ** Set: Updates the Member recursively<br/>
 <code>$User->name = 'bar';</code><br/>
-Updates the username in the database)
+Updates the username in the database
 * Exceptions:
 ** Exception with String description
 
