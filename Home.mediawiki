@@ -25,5 +25,5 @@ Example:<br/>
 |-
 | [[Global|Global]] || [[Home#Field|Field]] || -
 |-
-| [[Web|Web]] || [[Home#Field|Field]] || Holds functions for `/web/` client requests
+| [[Web|Web]] || [[Home#Field|Field]] || Holds functions for <code>/web/</code> client requests
 |}
