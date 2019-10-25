@@ -1,5 +1,4 @@
-= Structure =
-== Members ==
+= Members =
 {|
 ! Name !! type !! Description
 |-
