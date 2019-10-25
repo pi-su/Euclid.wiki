@@ -21,13 +21,13 @@ Example:<br/>
 {|
 ! Name !! Type !! Description
 |-
-| [[User|User]] || [[Home#object|Object]] || -
+| [[User|User]] || [[Home#Object|Object]] || -
 |-
-| [[Beatmap|Beatmap]] || [[Home#object|Object]] || -
+| [[Beatmap|Beatmap]] || [[Home#Object|Object]] || -
 |-
-| [[Score|Score]] || [[Home#object|Object]] || -
+| [[Score|Score]] || [[Home#Object|Object]] || -
 |-
-| [[Global|Global]] || [[Home#field|Field]] || -
+| [[Global|Global]] || [[Home#Field|Field]] || -
 |-
-| [[Web|Web]] || [[Home#field|Field]] || Holds functions for `/web/` client requests
+| [[Web|Web]] || [[Home#Field|Field]] || Holds functions for `/web/` client requests
 |}
