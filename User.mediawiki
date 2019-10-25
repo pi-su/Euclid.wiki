@@ -25,5 +25,4 @@
 | time_registered || DATETIME || user registration date + time
 |-
 | userpage || TEXT || custom (markdown) userpage content
-|-
 |}
