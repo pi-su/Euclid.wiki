@@ -1,1 +1,6 @@
-[[#wiki-wrapper|Back to top]]
+{|
+| [[Home]]
+| [[User]]
+| [[Beatmap]]
+| [[Web]]
+|}
