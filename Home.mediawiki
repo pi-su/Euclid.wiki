@@ -17,13 +17,13 @@ Example:<br/>
 {|
 ! Name !! Type !! Description
 |-
-| [[User|User]] || [[Home#Object|Object]] || -
+| [[User]] || [[Home#Object|Object]] || -
 |-
-| [[Beatmap|Beatmap]] || [[Home#Object|Object]] || -
+| [[Beatmap]] || [[Home#Object|Object]] || -
 |-
-| [[Score|Score]] || [[Home#Object|Object]] || -
+| [[Score]] || [[Home#Object|Object]] || -
 |-
-| [[Global|Global]] || [[Home#Field|Field]] || -
+| [[Global]] || [[Home#Field|Field]] || -
 |-
-| [[Web|Web]] || [[Home#Field|Field]] || Holds functions for <code>/web/</code> client requests
+| [[Web]] || [[Home#Field|Field]] || Holds functions for <code>/web/</code> client requests
 |}
