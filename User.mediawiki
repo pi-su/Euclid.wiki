@@ -1,3 +1,10 @@
+= Info =
+* Namespace: [[Global]]
+* Overloads:
+** Set: Updates the Member recursively (<code>$User->name = 'bar';</code> will update the username in the database)
+* Exceptions:
+** Exception with String description
+
 = Members =
 {|
 ! Name !! type !! Description
