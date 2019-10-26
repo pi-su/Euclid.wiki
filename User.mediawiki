@@ -8,21 +8,24 @@
 
 = Members =
 {|
-! Name !! type !! Description
+! Name !! type !! Description !! Example
 |-
-| id || int(11) ||unique user id
+| id || int(11) ||unique user id || 6
 |-
-| name || varchar(32) || unique user name
+| name || varchar(32) || unique user name || peppy
 |-
-| mail || varchar(64) || user email address
+| mail || varchar(64) || user email address || pe@ppy.sh
 |-
-| discord || varchar(64) || user discord tag
+| discord || varchar(64) || user discord tag || peppy#1337
 |-
-| website || varchar(64) || user custom url
+| website || varchar(64) || user custom url || https://ppy.sh
 |-
-| permissions || int(11) || user [[permissions]]
+| permissions || int(11) || user [[permissions]] || over 9000
 |-
-| time_registered || DATETIME || user registration date + time
+| time_registered || DATETIME || user registration date + time || 2007-01-31 00:00:00
 |-
-| userpage || TEXT || custom (markdown) userpage content
+| userpage || TEXT || custom (markdown) userpage content || <code>Hello this is my [[//ppy.sh|homepage]]</code>
+|-
+| mirror || varchar(64) || url to beatmap mirror || <code>https://storage.ripple.moe/d/{set}{novideo}</code>
+|-
 |}
